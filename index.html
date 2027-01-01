@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rafał Czownicki – Software engineer</title>
-  <meta name="description" content="Rafał Czownicki – PHP and Magento 2 developer with hands-on DevOps experience.">
+  <title>Rafał Czownicki – Tech lead, agentic software delivery</title>
+  <meta name="description" content="Rafał Czownicki – tech lead with 12 years in commercial software. Magento 2 and agentic software delivery.">
   <link rel="preload" href="assets/fonts/IBMPlexSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="main.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 
@@ -20,130 +21,461 @@
 <main class="wrap">
 
   <section class="hero">
-    <p class="eyebrow">Software engineer</p>
+    <p class="eyebrow">Tech lead · agentic software delivery</p>
     <h1>Rafał Czownicki</h1>
-    <p class="lead">PHP and Magento 2 developer with hands-on DevOps experience. Based in Gorzów Wielkopolski, Poland.</p>
+    <p class="lead">I set up the standards, skills and guardrails that let AI coding agents deliver production work in a brown-field e-commerce platform. Based in Gorzów Wielkopolski, Poland. I work remotely.</p>
     <div class="actions">
       <a class="btn btn-primary" href="mailto:rafczow@gmail.com">Email me</a>
       <a class="btn btn-secondary" href="https://github.com/rafczow">View GitHub profile</a>
+      <button class="btn btn-secondary btn-print" type="button" hidden>Download PDF</button>
     </div>
   </section>
 
   <dl class="contact">
     <div><dt class="mono">Email</dt><dd><a href="mailto:rafczow@gmail.com">rafczow@gmail.com</a></dd></div>
-    <div><dt class="mono">Phone</dt><dd><a href="tel:+48571313255">+48 571 313 255</a></dd></div>
+    <div><dt class="mono">Phone</dt><dd><a href="tel:+48455588086">+48 455 588 086</a></dd></div>
     <div><dt class="mono">GitHub</dt><dd><a href="https://github.com/rafczow">github.com/rafczow</a></dd></div>
+    <div><dt class="mono">Stack Overflow</dt><dd><a href="https://stackoverflow.com/users/2999761">stackoverflow.com/users/2999761</a></dd></div>
     <div><dt class="mono">Web</dt><dd><a href="https://webrc.pl">webrc.pl</a></dd></div>
-    <div><dt class="mono">Location</dt><dd>Gorzów Wielkopolski, Poland</dd></div>
   </dl>
 
   <section class="section" aria-labelledby="h-summary">
     <div class="section-head">
-      <p class="eyebrow">01 / 04</p>
+      <p class="eyebrow">01 / 05</p>
       <h2 id="h-summary">Summary</h2>
     </div>
-    <div class="section-body summary-body">
-      <ul class="summary-list">
-        <li>Over 6 years of experience as a professional developer.</li>
-        <li>High commitment and a sense of responsibility.</li>
-        <li>Hands-on DevOps experience and practical Docker knowledge.</li>
-        <li>After years of e-commerce development, I'm now striving to learn new frameworks and technologies.</li>
-      </ul>
-      <div class="card stat">
-        <p class="mono">Project NPS</p>
-        <p class="value">6 → 9</p>
-        <p class="note">In three months, under my lead.</p>
+    <ul class="section-body summary-list">
+      <li>Tech lead with 12 years in commercial software and more than 10 on Magento. Sole technical owner of doppler's e-commerce platform since 2022.</li>
+      <li>I designed and run an agentic delivery pipeline with Claude Code: skills, guardrail documents and review gates that take work from a ticket to a merge-ready merge request.</li>
+      <li>I turn unwritten platform and business knowledge into structured instructions that agents and new developers can follow.</li>
+      <li>I own the technical roadmap, architecture decisions, CI/CD and code review, and I work directly with product owners and business stakeholders.</li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="h-agentic">
+    <div class="section-head">
+      <p class="eyebrow">02 / 05</p>
+      <h2 id="h-agentic">Agentic delivery</h2>
+      <p class="status">ADP · in use at doppler</p>
+    </div>
+    <div class="section-body agentic">
+      <p class="measure">At doppler I designed the Agentic Delivery Pipeline (ADP). It lets AI agents carry work from a ticket to a merge-ready merge request, inside the GitLab process the team already had. The hard part is not writing code. It is knowing which unwritten constraint a change is about to break.</p>
+      <div class="cards">
+        <div class="card stat">
+          <p class="value">92</p>
+          <p class="small">custom modules in one Magento 2.4 codebase</p>
+        </div>
+        <div class="card stat">
+          <p class="value">3</p>
+          <p class="small">brands and three Hyvä themes served from it</p>
+        </div>
+        <div class="card stat">
+          <p class="value">7+</p>
+          <p class="small">markets, two of them independent subsidiaries</p>
+        </div>
+      </div>
+      <ol class="pipeline" aria-label="Pipeline steps">
+        <li><span>issue or brief</span></li>
+        <li><span>triage</span></li>
+        <li><span>claim</span></li>
+        <li><span>implement</span></li>
+        <li><span>validation gate</span></li>
+        <li><span>review loop</span></li>
+        <li class="gate"><span>human approval</span></li>
+        <li><span>merge</span></li>
+      </ol>
+      <div class="cards">
+        <div class="card feature">
+          <p class="mono">01 / Platform standards</p>
+          <h3>Rules agents read before they write</h3>
+          <p>AGENTS.md holds a task router, the mandatory module mechanisms and three lists: Always, Ask first, Never. SDLC, code review and backward-compatibility documents define what a well-formed change is.</p>
+        </div>
+        <div class="card feature">
+          <p class="mono">02 / Skills and configuration</p>
+          <h3>Small skills that chain</h3>
+          <p>One Claude Code skill per step, each taking the artefact the previous one produced. One config file declares the branch, tracker, validation commands and labels. I wrote the GitLab tracker descriptor on the glab CLI.</p>
+        </div>
+        <div class="card feature">
+          <p class="mono">03 / Reliability</p>
+          <h3>Checks for non-deterministic work</h3>
+          <p>Every change passes an ordered gate: static standards, PHPUnit, Jest. Results are compared against the merge-base, so only failures the change introduced count. A fix log records symptom, cause, fix, verify, prevent.</p>
+        </div>
+        <div class="card feature">
+          <p class="mono">04 / Human control</p>
+          <h3>Autonomy up to the merge request</h3>
+          <p>Agents never approve what they wrote and never give QA sign-off. They ask before touching shared environments or subsidiary stores. A person cuts every release.</p>
+        </div>
+      </div>
+      <p class="mono">Written up as a method definition · draft, November 2026</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-experience">
+    <div class="section-head">
+      <p class="eyebrow">03 / 05</p>
+      <h2 id="h-experience">Experience</h2>
+    </div>
+    <div class="section-body">
+      <div class="tabs" role="tablist" aria-label="Experience views" hidden>
+        <button class="tab" type="button" role="tab" id="tab-exp" aria-controls="panel-exp" aria-selected="true">Experience</button>
+        <button class="tab" type="button" role="tab" id="tab-time" aria-controls="panel-time" aria-selected="false" tabindex="-1">Timeline</button>
+      </div>
+
+      <div class="panel-exp" id="panel-exp" role="tabpanel" aria-labelledby="tab-exp">
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>doppler E. Doppler &amp; Co GmbH</h3>
+              <p class="mono">Apr 2022 – present</p>
+            </div>
+            <p class="small">Remote</p>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>PHP</li>
+            <li>Magento 2</li>
+            <li>Hyvä</li>
+            <li>Tailwind</li>
+            <li>Docker</li>
+            <li>GitLab CI</li>
+            <li>Nginx</li>
+            <li>Tideways</li>
+            <li>Cypress</li>
+            <li>Claude Code</li>
+          </ul>
+          <div class="event event-job">
+            <p class="mono">Apr 2022</p>
+            <h4>Started as tech lead for e-commerce</h4>
+          </div>
+          <ul class="bullets">
+            <li>Designed and rolled out the Agentic Delivery Pipeline with Claude Code inside the existing GitLab process: issues, merge requests, labels and CI.</li>
+            <li>Own the technical roadmap, backend architecture and integrations with ERP, PIM and payment systems.</li>
+            <li>Delivered the Hyvä storefront project end to end: scope, team, development, delivery and maintenance.</li>
+            <li>Hired, onboarded and mentor developers. Own CI/CD, code review and production issue analysis.</li>
+          </ul>
+          <figure class="card quote">
+            <blockquote>“I enjoy working with you. You are truly honest when it's needed and you always think one step ahead. The development quality of our store exploded when you joined the project.”</blockquote>
+            <figcaption class="mono">Christina · Product Owner · doppler E. Doppler &amp; Co GmbH</figcaption>
+          </figure>
+        </article>
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>Divante</h3>
+              <p class="mono">Aug 2019 – Apr 2022</p>
+            </div>
+            <p class="small">Remote</p>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>PHP</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+            <li>Magento 2</li>
+            <li>Knockout.js</li>
+            <li>Docker</li>
+            <li>Nginx</li>
+          </ul>
+          <div class="event event-job">
+            <p class="mono">Aug 2019</p>
+            <h4>Started as PHP developer (Magento 2)</h4>
+          </div>
+          <ul class="bullets">
+            <li>Stepped in as project lead for a Scrum team and planned delivery with the client. Client NPS rose from 6 to 9 in three months.</li>
+            <li>Led development with SEO agencies. Sistrix Visibility Index rose from 0.3 to 1.2 in six months.</li>
+            <li>Built custom Magento 2 features for brands such as Carrefour and Gino Rossi, and prepared a Shopware to Magento 2 data migration.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>Smart Valley</h3>
+              <p class="mono">Aug 2018 – Aug 2019</p>
+            </div>
+            <p class="small">Wrocław and remote</p>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>C#</li>
+            <li>.NET</li>
+            <li>Neo4j</li>
+            <li>ELK</li>
+            <li>React</li>
+            <li>Docker</li>
+            <li>Azure</li>
+          </ul>
+          <div class="event event-job">
+            <p class="mono">Aug 2018</p>
+            <h4>Started as .NET developer with DevOps</h4>
+          </div>
+          <ul class="bullets">
+            <li>Built a .NET application on a graph database for fast search of car parts, substitutes, models and brands.</li>
+            <li>Set up container-based environments, CI/CD and live monitoring with the ELK stack. Ran production on a Docker Swarm cluster in Azure.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>FastWhiteCat</h3>
+              <p class="mono">Feb 2017 – Jul 2018</p>
+            </div>
+            <p class="small">Wrocław</p>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>PHP</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+            <li>REST</li>
+            <li>Magento 2</li>
+            <li>Docker</li>
+          </ul>
+          <div class="event event-job">
+            <p class="mono">Feb 2017</p>
+            <h4>Started as PHP developer (Magento 2)</h4>
+          </div>
+          <ul class="bullets">
+            <li>Took Magento 2 projects from zero to production for GoSport, 4F and Dr.Max, across frontend and backend.</li>
+            <li>Integrated stores with payment gateways, shipping carriers and ERP systems.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>X-coding IT Studio</h3>
+              <p class="mono">Oct 2015 – Feb 2017</p>
+            </div>
+            <p class="small">Wrocław</p>
+          </div>
+          <div class="event event-job">
+            <p class="mono">Oct 2015</p>
+            <h4>Started as PHP developer (Magento)</h4>
+          </div>
+          <ul class="bullets">
+            <li>Integrated pocztakwiatowa.pl with a global floral network of about 50,000 florists.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <div class="job-head">
+              <h3>Yasecure Software Development</h3>
+              <p class="mono">Apr 2014 – Aug 2015</p>
+            </div>
+            <p class="small">Wrocław</p>
+          </div>
+          <div class="event event-job">
+            <p class="mono">Apr 2014</p>
+            <h4>Started as junior PHP developer</h4>
+          </div>
+          <ul class="bullets">
+            <li>Built WordPress sites and custom features in a Symfony 3 project.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="panel-time" id="panel-time" role="tabpanel" aria-labelledby="tab-time" hidden>
+        <div class="year">
+          <h3>2026</h3>
+          <ul class="events">
+            <li class="event event-milestone">
+              <p class="mono">Nov · Milestone</p>
+              <p class="event-title">Wrote up the Agentic Delivery Pipeline <span>at doppler</span></p>
+              <p class="small">A method definition, in draft. The pipeline is in use.</p>
+              <ul class="tech" aria-label="Technologies">
+                <li>Claude Code</li>
+                <li>GitLab CI</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2022</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Apr · Job</p>
+              <p class="event-title">Started as tech lead for e-commerce <span>at doppler E. Doppler &amp; Co GmbH</span></p>
+              <p class="small">Sole technical owner of the e-commerce platform.</p>
+              <ul class="tech" aria-label="Technologies">
+                <li>PHP</li>
+                <li>Magento 2</li>
+                <li>Hyvä</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2019</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Aug · Job</p>
+              <p class="event-title">Started as PHP developer (Magento 2) <span>at Divante</span></p>
+              <p class="small">Stepped in as project lead. Client NPS rose from 6 to 9 in three months.</p>
+              <ul class="tech" aria-label="Technologies">
+                <li>PHP</li>
+                <li>Magento 2</li>
+                <li>Knockout.js</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2018</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Aug · Job</p>
+              <p class="event-title">Started as .NET developer with DevOps <span>at Smart Valley</span></p>
+              <p class="small">Search for car parts on a graph database.</p>
+              <ul class="tech" aria-label="Technologies">
+                <li>C#</li>
+                <li>.NET</li>
+                <li>Neo4j</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2017</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Feb · Job</p>
+              <p class="event-title">Started as PHP developer (Magento 2) <span>at FastWhiteCat</span></p>
+              <p class="small">Stores for GoSport, 4F and Dr.Max.</p>
+              <ul class="tech" aria-label="Technologies">
+                <li>PHP</li>
+                <li>Magento 2</li>
+                <li>REST</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2015</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Oct · Job</p>
+              <p class="event-title">Started as PHP developer (Magento) <span>at X-coding IT Studio</span></p>
+              <p class="small">Connected pocztakwiatowa.pl to a global floral network.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="year">
+          <h3>2014</h3>
+          <ul class="events">
+            <li class="event event-job">
+              <p class="mono">Apr · Job</p>
+              <p class="event-title">Started as junior PHP developer <span>at Yasecure Software Development</span></p>
+              <p class="small">First job in software.</p>
+            </li>
+            <li class="event event-edu">
+              <p class="mono">Certificate</p>
+              <p class="event-title">Cisco CCNA Routing and Switching</p>
+            </li>
+            <li class="event event-edu">
+              <p class="mono">Certificate</p>
+              <p class="event-title">Technician-specialist</p>
+            </li>
+            <li class="event event-edu">
+              <p class="mono">Education</p>
+              <p class="event-title">Finished technical school no. 10 <span>at Elektroniczne Zakłady Naukowe</span></p>
+              <p class="small">IT specialist, internet applications. Started in 2010.</p>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="h-skills">
     <div class="section-head">
-      <p class="eyebrow">02 / 04</p>
-      <h2 id="h-skills">Key skills</h2>
-      <p class="mono">Scale: 1 beginner → 10 expert</p>
+      <p class="eyebrow">04 / 05</p>
+      <h2 id="h-skills">Skills</h2>
     </div>
-    <div class="section-body skills-body">
-
-      <div class="card skill-group">
-        <h3>Programming languages</h3>
-        <ul>
-          <li class="skill"><span class="skill-name">PHP</span><span class="meter" aria-hidden="true"><span style="--v:80%"></span></span><span class="skill-score mono">8/10</span></li>
-          <li class="skill"><span class="skill-name">JavaScript</span><span class="meter" aria-hidden="true"><span style="--v:20%"></span></span><span class="skill-score mono">2/10</span></li>
-          <li class="skill"><span class="skill-name">HTML/CSS</span><span class="meter" aria-hidden="true"><span style="--v:90%"></span></span><span class="skill-score mono">9/10</span></li>
+    <div class="section-body skills">
+      <div>
+        <h3>AI and agentic engineering</h3>
+        <ul class="chips">
+          <li>Claude Code</li>
+          <li>Agentic workflows</li>
+          <li>Skills</li>
+          <li>AGENTS.md guardrails</li>
+          <li>Git worktrees</li>
+          <li>obra/superpowers</li>
+          <li>skills.sh</li>
         </ul>
       </div>
-
-      <div class="card skill-group">
-        <h3>Frameworks</h3>
-        <ul>
-          <li class="skill"><span class="skill-name">Magento 2</span><span class="meter" aria-hidden="true"><span style="--v:90%"></span></span><span class="skill-score mono">9/10</span></li>
-          <li class="skill"><span class="skill-name">Symfony</span><span class="meter" aria-hidden="true"><span style="--v:30%"></span></span><span class="skill-score mono">3/10</span></li>
+      <div>
+        <h3>Backend and architecture</h3>
+        <ul class="chips">
+          <li>PHP 8.2+</li>
+          <li>Magento 2</li>
+          <li>Symfony</li>
+          <li>MySQL</li>
+          <li>REST / GraphQL / SOAP</li>
+          <li>ERP, PIM and payment integrations</li>
         </ul>
       </div>
-
-      <div class="card skill-group">
-        <h3>Databases</h3>
-        <ul>
-          <li class="skill"><span class="skill-name">SQL</span><span class="meter" aria-hidden="true"><span style="--v:60%"></span></span><span class="skill-score mono">6/10</span></li>
-          <li class="skill"><span class="skill-name">NoSQL</span><span class="meter" aria-hidden="true"><span style="--v:20%"></span></span><span class="skill-score mono">2/10</span></li>
+      <div>
+        <h3>Delivery and operations</h3>
+        <ul class="chips">
+          <li>Docker</li>
+          <li>GitLab CI/CD</li>
+          <li>Nginx</li>
+          <li>Redis</li>
+          <li>Varnish</li>
+          <li>Tideways</li>
+          <li>Grafana</li>
+          <li>Cypress</li>
         </ul>
       </div>
-
-      <div class="card skill-group">
-        <h3>Other</h3>
-        <ul>
-          <li class="skill"><span class="skill-name">Linux + Docker</span><span class="meter" aria-hidden="true"><span style="--v:70%"></span></span><span class="skill-score mono">7/10</span></li>
-          <li class="skill"><span class="skill-name">Git</span><span class="meter" aria-hidden="true"><span style="--v:80%"></span></span><span class="skill-score mono">8/10</span></li>
+      <div>
+        <h3>Frontend</h3>
+        <ul class="chips">
+          <li>JavaScript</li>
+          <li>Hyvä</li>
+          <li>Tailwind</li>
+          <li>Knockout.js</li>
         </ul>
       </div>
-
+      <div>
+        <h3>Also shipped with</h3>
+        <ul class="chips">
+          <li>C# / .NET</li>
+          <li>React</li>
+          <li>Neo4j</li>
+          <li>ELK stack</li>
+          <li>Azure</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Self-studied <small>(non-commercial)</small></h3>
+        <ul class="chips">
+          <li>OpenSearch</li>
+          <li>RabbitMQ</li>
+          <li>TDD</li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="h-tools">
+  <section class="section" aria-labelledby="h-education">
     <div class="section-head">
-      <p class="eyebrow">03 / 04</p>
-      <h2 id="h-tools">Tools and methods</h2>
+      <p class="eyebrow">05 / 05</p>
+      <h2 id="h-education">Education and languages</h2>
     </div>
-    <div class="section-body stack">
-      <div>
-        <h3>Project development and management</h3>
-        <ul class="chips">
-          <li>composer</li><li>npm</li><li>Nginx</li><li>GitLab</li><li>Bitbucket</li><li>Jira</li><li>Redmine</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Methodologies</h3>
-        <ul class="chips">
-          <li>Agile</li><li>CI/CD</li><li>RWD</li><li>PWA</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Self-studied <small>(non-commercial experience)</small></h3>
-        <ul class="chips">
-          <li>Elasticsearch</li><li>RabbitMQ</li><li>TDD</li><li>DDD</li>
-        </ul>
-      </div>
+    <div class="section-body education">
+      <dl class="rows">
+        <div><dt>Technical school no. 10, Elektroniczne Zakłady Naukowe, Wrocław. IT specialist, internet applications.</dt><dd class="mono">2010 – 2014</dd></div>
+        <div><dt>Cisco CCNA Routing and Switching certificate</dt><dd class="mono">2014</dd></div>
+        <div><dt>Technician-specialist certificate</dt><dd class="mono">2014</dd></div>
+      </dl>
+      <dl class="rows">
+        <div><dt>Polish</dt><dd class="mono">Native</dd></div>
+        <div><dt>English</dt><dd class="mono">Fluent (C1/C2)</dd></div>
+      </dl>
     </div>
-  </section>
-
-  <section class="section" aria-labelledby="h-lang">
-    <div class="section-head">
-      <p class="eyebrow">04 / 04</p>
-      <h2 id="h-lang">Languages</h2>
-    </div>
-    <dl class="section-body lang-list">
-      <div><dt>Polish</dt><dd class="mono">Native</dd></div>
-      <div><dt>English</dt><dd class="mono">Fluent (C1/C2)</dd></div>
-    </dl>
   </section>
 
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Rafał Czownicki · Software engineer</p>
+    <p>Rafał Czownicki · Tech lead · agentic software delivery</p>
     <p><a href="https://webrc.pl">webrc.pl</a></p>
   </div>
 </footer>
